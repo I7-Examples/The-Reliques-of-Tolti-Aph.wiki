@@ -1,0 +1,1 @@
+Due to a known bug in Inform 7 10.1 ([I7-2242](https://inform7.atlassian.net/browse/I7-2242)) this example can't be compiled.
